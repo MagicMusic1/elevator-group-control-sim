@@ -1,0 +1,359 @@
+No saved snapshot found. A new simulation was initialized.
+
+================ Apartment Elevator Group Control ================
+Time: 00:00:00 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 0
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Request management ----------
+1. Add normal call
+2. Add fire rescue call (fire mode only)
+3. List active calls
+4. List all calls
+0. Back
+Select: Zone (1=A, 2=B, 3=C, 4=D): Origin floor (1-16): Destination floor (1-16): Passengers (1-10): Normal call #1 created.
+
+---------- Request management ----------
+1. Add normal call
+2. Add fire rescue call (fire mode only)
+3. List active calls
+4. List all calls
+0. Back
+Select: Zone (1=A, 2=B, 3=C, 4=D): Origin floor (1-16): Destination floor (1-16): Passengers (1-10): Normal call #2 created.
+
+---------- Request management ----------
+1. Add normal call
+2. Add fire rescue call (fire mode only)
+3. List active calls
+4. List all calls
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:00:00 | Fire mode: OFF | Waiting: 2 | Onboard: 0 | Done: 0
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Advance simulation ----------
+Current time: 00:00:00
+1. Step 5 seconds
+2. Advance N seconds (multiple of 5)
+3. Advance N minutes
+0. Back
+Select: Simulation time is now 00:00:05.
+
+---------- Advance simulation ----------
+Current time: 00:00:05
+1. Step 5 seconds
+2. Advance N seconds (multiple of 5)
+3. Advance N minutes
+0. Back
+Select: Seconds (5-86400, multiple of 5): Simulation time is now 00:00:35.
+
+---------- Advance simulation ----------
+Current time: 00:00:35
+1. Step 5 seconds
+2. Advance N seconds (multiple of 5)
+3. Advance N minutes
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:00:35 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 2
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+================ Elevator Status at 00:00:35 ================
+Fire mode: OFF | Fire elevator: C5
+Zone A:
+  A1 floor=04 state=IDLE        load= 0/10 alarm= 0s                
+  A2 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  A3 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  A4 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  A5 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+Zone B:
+  B1 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  B2 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  B3 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  B4 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  B5 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+Zone C:
+  C1 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  C2 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  C3 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  C4 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  C5 floor=01 state=IDLE        load= 0/10 alarm= 0s                [FIRE]
+Zone D:
+  D1 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  D2 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  D3 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  D4 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+  D5 floor=01 state=IDLE        load= 0/10 alarm= 0s                
+
+================ Apartment Elevator Group Control ================
+Time: 00:00:35 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 2
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+==================== Audit Statistics at 00:00:35 ====================
+Fire mode: OFF | Simulation ticks: 7
+
+Kind      Total Waiting Onboard   Done    PaxDone   AvgWait(s)   MaxWait(s)
+Normal        2       0       0      2         10          5.0            5
+Rescue        0       0       0      0          0          0.0            0
+All           2       0       0      2         10          5.0            5
+
+Operation statistics:
+  Elevator utilization : 2.14% (3 busy ticks / 140 possible ticks)
+  Empty runs           : 0
+  Empty travel floors  : 0
+  Full-load alarms     : 1
+  Elevator states      : IDLE=20, TO_PICKUP=0, IN_SERVICE=0, MAINTENANCE=0
+
+Notes:
+- Waiting includes reserved calls that have not boarded yet.
+- Average and maximum waits use calls already picked up (onboard or done).
+- Wait time = (pickup tick - arrival tick) * 5 s.
+- Utilization = sum of elevator busy ticks / (7 ticks * 20 elevators).
+- Busy means the elevator ended a tick in TO_PICKUP or IN_SERVICE.
+
+================ Apartment Elevator Group Control ================
+Time: 00:00:35 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 2
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Maintenance management ----------
+1. Enter maintenance
+2. Exit maintenance
+3. Show elevator status
+0. Back
+Select: Elevator number (1-20, A1=1, A2=2, ..., D5=20): A2 is now in maintenance at floor 1.
+
+---------- Maintenance management ----------
+1. Enter maintenance
+2. Exit maintenance
+3. Show elevator status
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:00:35 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 2
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Fire emergency management ----------
+Time: 00:00:35 | Fire mode: OFF
+C5: floor 1, state IDLE, load 0/10
+1. Start fire mode
+2. End fire mode
+3. Show elevator status
+0. Back
+Select: Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+
+---------- Fire emergency management ----------
+Time: 00:00:35 | Fire mode: ON
+C5: floor 1, state IDLE, load 0/10
+1. Start fire mode
+2. End fire mode
+3. Show elevator status
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:00:35 | Fire mode: ON | Waiting: 0 | Onboard: 0 | Done: 2
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Request management ----------
+1. Add normal call
+2. Add fire rescue call (fire mode only)
+3. List active calls
+4. List all calls
+0. Back
+Select: Rescue calls are served only by the fire elevator C5.
+Origin floor (1-16): Destination floor (1-16): Passengers (1-10): Rescue call #3 created.
+
+---------- Request management ----------
+1. Add normal call
+2. Add fire rescue call (fire mode only)
+3. List active calls
+4. List all calls
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:00:35 | Fire mode: ON | Waiting: 1 | Onboard: 0 | Done: 2
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Advance simulation ----------
+Current time: 00:00:35
+1. Step 5 seconds
+2. Advance N seconds (multiple of 5)
+3. Advance N minutes
+0. Back
+Select: Seconds (5-86400, multiple of 5): Simulation time is now 00:01:35.
+
+---------- Advance simulation ----------
+Current time: 00:01:35
+1. Step 5 seconds
+2. Advance N seconds (multiple of 5)
+3. Advance N minutes
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:01:35 | Fire mode: ON | Waiting: 0 | Onboard: 0 | Done: 3
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+==================== Audit Statistics at 00:01:35 ====================
+Fire mode: ON | Simulation ticks: 19
+
+Kind      Total Waiting Onboard   Done    PaxDone   AvgWait(s)   MaxWait(s)
+Normal        2       0       0      2         10          5.0            5
+Rescue        1       0       0      1          2          5.0            5
+All           3       0       0      3         12          5.0            5
+
+Operation statistics:
+  Elevator utilization : 1.84% (7 busy ticks / 380 possible ticks)
+  Empty runs           : 0
+  Empty travel floors  : 0
+  Full-load alarms     : 1
+  Elevator states      : IDLE=19, TO_PICKUP=0, IN_SERVICE=0, MAINTENANCE=1
+
+Notes:
+- Waiting includes reserved calls that have not boarded yet.
+- Average and maximum waits use calls already picked up (onboard or done).
+- Wait time = (pickup tick - arrival tick) * 5 s.
+- Utilization = sum of elevator busy ticks / (19 ticks * 20 elevators).
+- Busy means the elevator ended a tick in TO_PICKUP or IN_SERVICE.
+
+================ Apartment Elevator Group Control ================
+Time: 00:01:35 | Fire mode: ON | Waiting: 0 | Onboard: 0 | Done: 3
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- Fire emergency management ----------
+Time: 00:01:35 | Fire mode: ON
+C5: floor 5, state IDLE, load 0/10
+1. Start fire mode
+2. End fire mode
+3. Show elevator status
+0. Back
+Select: Fire mode is OFF. C5 returns to normal zone C duty.
+
+---------- Fire emergency management ----------
+Time: 00:01:35 | Fire mode: OFF
+C5: floor 5, state IDLE, load 0/10
+1. Start fire mode
+2. End fire mode
+3. Show elevator status
+0. Back
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:01:35 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 3
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+---------- File and log management ----------
+Time: 00:01:35 | Calls: 3 | Ticks: 19
+1. Save snapshot (elevator_data.dat)
+2. Load snapshot (elevator_data.dat) - replaces current state
+0. Back
+The run log is appended to elevator_log.txt.
+Select: Snapshot saved to elevator_data.dat.
+
+---------- File and log management ----------
+Time: 00:01:35 | Calls: 3 | Ticks: 19
+1. Save snapshot (elevator_data.dat)
+2. Load snapshot (elevator_data.dat) - replaces current state
+0. Back
+The run log is appended to elevator_log.txt.
+Select: 
+================ Apartment Elevator Group Control ================
+Time: 00:01:35 | Fire mode: OFF | Waiting: 0 | Onboard: 0 | Done: 3
+1. Request management (normal calls, rescue calls, list)
+2. Advance simulation time
+3. Elevator status
+4. Maintenance management
+5. Fire emergency management
+6. Statistics
+7. Save / load data
+8. Rules summary
+0. Save and exit
+Select: 
+Snapshot saved to elevator_data.dat.

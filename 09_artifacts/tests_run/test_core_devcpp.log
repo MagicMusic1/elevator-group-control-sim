@@ -1,0 +1,85 @@
+PASS test_init_and_time
+PASS test_single_trip
+PASS test_nearest_elevator
+PASS test_tie_more_passengers
+PASS test_fifo_batch
+PASS test_full_alarm_blocks_boarding
+PASS test_peak_hold
+PASS test_hold_boundaries
+Invalid elevator.
+Invalid elevator.
+A1 is now in maintenance at floor 1.
+A1 is already in maintenance.
+A1 left maintenance and is idle at floor 1.
+A1 is not in maintenance.
+A2 cannot enter maintenance while its state is IN_SERVICE.
+A3 cannot enter maintenance while its state is TO_PICKUP.
+A4 is not empty and cannot enter maintenance.
+A1 is now in maintenance at floor 1.
+A2 is now in maintenance at floor 1.
+A3 is now in maintenance at floor 1.
+A4 is now in maintenance at floor 1.
+A5 is now in maintenance at floor 1.
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+Fire elevator C5 cannot enter maintenance while fire mode is active.
+A1 is now in maintenance at floor 1.
+C5 is now in maintenance at floor 1.
+C5 is in maintenance. Exit maintenance before starting fire mode.
+C5 left maintenance and is idle at floor 1.
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+PASS test_maintenance
+Rescue calls can only be added while fire mode is active.
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+Fire mode is already active.
+Fire mode cannot end: 2 rescue call(s) are still waiting or onboard.
+Fire mode cannot end: 1 rescue call(s) are still waiting or onboard.
+Fire mode is OFF. C5 returns to normal zone C duty.
+C1 is now in maintenance at floor 2.
+C2 is now in maintenance at floor 1.
+C3 is now in maintenance at floor 1.
+C4 is now in maintenance at floor 1.
+PASS test_fire_mode
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+PASS test_fire_idle_skips_normal
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+Fire mode is OFF. C5 returns to normal zone C duty.
+PASS test_fire_route_and_normal_after
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+C5 is still IN_SERVICE. Wait until C5 is idle before ending fire mode.
+PASS test_fire_busy_end_denied
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+This file is not an elevator snapshot.
+PASS test_storage
+Zone must be A, B, C, or D.
+Zone must be A, B, C, or D.
+Origin floor must be between 1 and 16.
+Origin floor must be between 1 and 16.
+Destination floor must be between 1 and 16.
+Destination floor must be between 1 and 16.
+Origin and destination floors must be different.
+Passengers must be between 1 and 10.
+Passengers must be between 1 and 10.
+Rescue calls can only be added while fire mode is active.
+Fire mode is ON.
+C5 will finish its current trip, then serve rescue calls only.
+Add rescue calls from Request management option 2.
+Origin and destination floors must be different.
+The call table is full (512 records). Save or start a new simulation.
+PASS test_request_validation_and_counts
+
+Summary: 755 checks, 0 failures
+ALL TESTS PASSED

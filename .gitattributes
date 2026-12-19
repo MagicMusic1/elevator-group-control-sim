@@ -1,0 +1,6 @@
+# 文本文件入库统一使用 LF，避免 Windows 下自动转换换行
+* text=auto eol=lf
+
+# 二进制快照与截图不做换行转换
+*.png binary
+*.dat binary

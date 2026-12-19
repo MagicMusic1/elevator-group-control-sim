@@ -1,0 +1,11 @@
+# 编译产物
+09_artifacts/build/
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+
+# Dev-C++ 自动生成文件
+Makefile.win
+*.layout
